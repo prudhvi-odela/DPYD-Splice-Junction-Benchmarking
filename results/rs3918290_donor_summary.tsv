@@ -1,0 +1,7 @@
+canonical_minimum	group	donors	runs	linked_runs	observed_skip	covered_no_skip_detected	insufficient_coverage	unresolved_linkage
+3	carrier	4	6	6	3	1	0	0
+3	noncarrier	25	34	34	0	22	3	0
+5	carrier	4	6	6	3	1	0	0
+5	noncarrier	25	34	34	0	18	7	0
+10	carrier	4	6	6	3	0	1	0
+10	noncarrier	25	34	34	0	10	15	0

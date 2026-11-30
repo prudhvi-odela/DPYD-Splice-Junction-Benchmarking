@@ -1,0 +1,36 @@
+# DPYD Splice-Junction Benchmarking
+
+Can splice-associated *DPYD* variant effects be evaluated using publicly available genotype-linked RNA-seq data and exact splice-junction evidence?
+
+*DPYD* encodes dihydropyrimidine dehydrogenase. Established splice-associated alleles provide controls for testing whether computational predictions and RNA evidence can be linked to the same event. This project benchmarks three published controls and performs a donor-level comparison for rs3918290.
+
+## Key result
+
+The exact exon 13 → 15 junction was detected in **3 of 4 rs3918290 heterozygotes** in Geuvadis lymphoblastoid RNA-seq. The five positive runs represented three people. At the primary threshold of **at least five reads at each canonical junction per donor**, no skip reads were detected in **18 adequately covered noncarriers**. Seven additional noncarriers had insufficient coverage. All **40 runs from 29 donors** linked. The fourth carrier had zero skip reads and five reads at each canonical junction. It passed the primary threshold and had insufficient coverage at the stricter threshold of ten. [Aggregate results](results/rs3918290_donor_summary.tsv) · [Interpretation](docs/results_and_interpretation.md)
+
+## Data and workflow
+
+1. Establish exact GRCh38 alleles and expected junctions for rs3918290, rs75017182 and rs759732624 against the reverse-strand MANE transcript.
+2. Query hosted SpliceAI and Pangolin, GTEx and the Snaptron junction index. The benchmark also used Ensembl and limited GI-DB summary queries. Predictor scores suggest splice-site changes. A split read supports a junction, and a donor-genotype join ties that observation to a genetic group.
+3. Link Geuvadis RNA runs through ENA, 1000 Genomes Phase 3 genotypes and recount3 identifiers. Compare all four heterozygous donors with five prespecified noncarriers from each of five Geuvadis populations.
+4. Sum repeated RNA runs within each person and classify outcomes using exact skip reads and canonical-junction coverage. Insufficient coverage leaves zero skip reads uninterpretable.
+
+The scripts use **Python 3.13.3 and its standard library**. SpliceAI and Pangolin were accessed through Broad's hosted service. RNA evidence uses existing junction indexes. [Methods](docs/methods.md) · [Workflow](docs/computational_workflow.md) · [Data sources](metadata/sources.md)
+
+## Interpretation and limitations
+
+This is computational workflow validation using established variants. The small cohort, lymphoblastoid tissue and shallow local RNA coverage limit inference about assay sensitivity, liver biology, clinical outcomes and other variants. The coverage threshold is operational. A covered zero means no skip was detected in the indexed evidence. The two other controls have published molecular evidence, but the inspected public sources did not verify the complete event in linked carriers. The GI-DB gene response reached its 5,000-row cap. Its 4,416 intronic SNVs were left unscreened. [Limitations](docs/limitations.md)
+
+## Reproduce
+
+Follow [the reproducibility guide](docs/reproducibility.md) to obtain public inputs locally or reuse a separately retained historical snapshot. Only aggregate outputs are included. Hosted endpoint revisions and source data can change, and immutable predictor model builds were unavailable.
+
+| Path | Contents |
+|---|---|
+| `scripts/` | Bounded data requests, benchmark summaries, sample linkage, donor analysis and aggregate export |
+| `results/` | Aggregate donor-level findings and interpretation notes |
+| `docs/` | Background, question, methods, results, limitations and reproduction instructions |
+| `metadata/` | Source URLs, access notes and historical input checksums |
+| `environment/` | Python version specification |
+
+[Research background](docs/research_background.md) · [Research question](docs/research_question.md) · [References](docs/references.md) · [Citation](CITATION.cff)

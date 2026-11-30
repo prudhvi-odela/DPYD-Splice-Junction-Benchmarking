@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite the repository and the underlying studies."
+title: "DPYD Splice-Junction Benchmarking"
+type: software
+authors:
+  - name: "prudhvi-odela"
+repository-code: "https://github.com/prudhvi-odela/DPYD-Splice-Junction-Benchmarking"
+license: MIT

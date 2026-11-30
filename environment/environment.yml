@@ -1,0 +1,5 @@
+name: dpyd-splice-junction-benchmarking
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.3
