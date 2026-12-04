@@ -1,0 +1,13 @@
+run	junction	raw_exact	primary_qc	mapq20	anchor8	NH_filter	negative_strand	unresolved_strand	opposite_strand	missing_NH	accepted_fragments
+ERR188320	S	10	10	10	9	9	9	0	0	9	8
+ERR188320	I	6	6	6	5	5	5	0	0	5	5
+ERR188320	O	9	9	9	7	7	7	0	0	7	6
+ERR188075	S	6	6	6	6	6	6	0	0	6	6
+ERR188075	I	7	7	7	6	6	6	0	0	6	6
+ERR188075	O	7	7	7	6	6	6	0	0	6	6
+ERR188134	S	3	3	3	3	3	3	0	0	3	3
+ERR188134	I	5	5	5	5	5	5	0	0	5	5
+ERR188134	O	3	3	3	3	3	3	0	0	3	3
+ERR188137	S	2	2	2	2	2	2	0	0	2	2
+ERR188137	I	9	9	9	8	8	8	0	0	8	6
+ERR188137	O	8	8	8	5	5	5	0	0	5	5

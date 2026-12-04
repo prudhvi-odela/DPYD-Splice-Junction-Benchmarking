@@ -1,0 +1,7 @@
+donor_label	run	status	historical_S	historical_I	historical_O	legacy_S	legacy_I	legacy_O
+D1	ERR188320	verified_region	7	4	5	9	5	7
+D2	ERR188075	verified_region	7	5	3	6	6	6
+D2	ERR204857	archive_pair_unavailable	6	4	2	UNVERIFIED	UNVERIFIED	UNVERIFIED
+D3	ERR188134	verified_region	4	4	3	3	5	3
+D3	ERR204840	archive_pair_unavailable	5	4	4	UNVERIFIED	UNVERIFIED	UNVERIFIED
+D4	ERR188137	verified_region	0	5	5	2	8	5

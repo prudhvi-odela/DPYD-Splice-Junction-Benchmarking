@@ -1,0 +1,6 @@
+id	proposed_sentence_or_claim	status	evidence	limit
+L37-01	All four available original Geuvadis carrier run BAMs contained the exact skip under the locked legacy filters.	Supported technical check	grch37_runs.tsv and grch37_filters.tsv	Carrier-only within-cohort check. Two runs unavailable.
+L37-02	ERR188137 had zero exact skips in the historical index and two in the legacy BAM.	Supported paired discrepancy	grch37_runs.tsv and grch37_zero_details.tsv	Two distinct fragments. One MAPQ value is unavailable and NH and strand tags were absent.
+L37-03	Each paired run differed from the historical index at one or more of the three junctions.	Supported paired discrepancy	grch37_runs.tsv	Do not claim that every junction within every run differed.
+L37-04	The discrepancy is caused by the aligner or reference build.	UNVERIFIED	verification_report.md causes discussion	Historical read identities unavailable. Distinguish possible factors from established causes.
+L37-05	MAGE independently replicated the splice event.	UNVERIFIED	Stage 2 remains open	No MAGE RNA counts.
