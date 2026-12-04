@@ -4,7 +4,12 @@ Can splice-associated *DPYD* variant effects be evaluated using publicly availab
 
 *DPYD* encodes dihydropyrimidine dehydrogenase. Established splice-associated alleles provide controls for testing whether computational predictions and RNA evidence can be linked to the same event. This project benchmarks three published controls and performs a donor-level comparison for rs3918290.
 
-## Expanded Geuvadis result
+## Research report and figures
+
+Start with the [plain-language project history](docs/project_history.md). The [locked plan](docs/locked_analysis_plan.md), [read-level audit](docs/stage2/grch37/verification_report.md), [statistical review](docs/stage3/statistical_review.md), and [manuscript draft](docs/stage4/manuscript.md) document the full analysis. Independent MAGE RNA replication remains pending.
+
+[Original coverage plot](results/geuvadis_junction_coverage.png) · [Detection and uncertainty plot](docs/stage3/historical_detection_intervals.png) · [Four-panel manuscript figure](docs/stage4/figure_1_geuvadis.png)
+\n## Expanded Geuvadis result
 
 The expanded comparison included **4 rs3918290 heterozygotes and 443 C/C noncarriers**, with all 645 eligible RNA-seq runs linked to recount3. Using the same threshold of five reads at each canonical junction for both groups, the exact exon 13 to 15 skip was detected in **2 of 3 qualifying heterozygotes** and **0 of 288 qualifying noncarriers**. A fourth heterozygote had seven skip reads and fell below that threshold because the less-covered canonical junction had four reads. At ten reads, no heterozygote qualified.
 
