@@ -1,0 +1,13 @@
+{
+  "vcf2020": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_phased/CCDG_14151_B01_GRM_WGS_2020-08-05_chr1.filtered.shapeit2-duohmm-phased.vcf.gz",
+  "vcf2022": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/1kGP_high_coverage_Illumina.chr1.filtered.SNV_INDEL_SV_phased_panel.vcf.gz",
+  "transcript": "https://rest.ensembl.org/lookup/id/ENST00000370192?expand=1;content-type=application/json",
+  "mage": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA851328&result=read_run&fields=run_accession,sample_alias,sample_title,library_name,fastq_ftp,fastq_bytes,submitted_ftp,sra_ftp&format=tsv",
+  "geuvadis": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB3366&result=read_run&fields=run_accession,sample_alias,sample_title,library_name,fastq_ftp,fastq_bytes,submitted_ftp,sra_ftp&format=tsv",
+  "reference_segment": "https://rest.ensembl.org/sequence/region/human/1:97382462..97593217:1?content-type=application/json",
+  "genotype_qc": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_raw_GT_with_annot/20201028_CCDG_14151_B01_GRM_WGS_2020-08-05_chr1.recalibrated_variants.vcf.gz",
+  "archive_manifest": "https://ftp.ebi.ac.uk/biostudies/fire/E-GEUV-/001/E-GEUV-1/Files/processed-data_filelist.tsv",
+  "phase3_rs3918290": "https://rest.ensembl.org/variation/human/rs3918290?genotypes=1;content-type=application/json",
+  "phase3_rs75017182": "https://rest.ensembl.org/variation/human/rs75017182?genotypes=1;content-type=application/json",
+  "geuvadis_expression": "https://ftp.ebi.ac.uk/biostudies/fire/E-GEUV-/001/E-GEUV-1/Files/E-GEUV-1/analysis_results/GD462.GeneQuantRPKM.50FN.samplename.resk10.txt.gz"
+}

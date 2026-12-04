@@ -1,0 +1,8 @@
+id	proposed_sentence_or_claim	status	evidence	limit
+S201	The 2020 phased 30× panel confirmed all four Geuvadis rs3918290 heterozygotes and the two rs3918290 and six rs75017182 MAGE carrier candidates.	Supported DNA	donor_flow.json, exact PASS genotype slices vcf2020.vcf, source URLs in sources.json	Manifest-linked call; no molecular RNA identity claim.
+S202	The locked matching procedure selected 10 MAGE controls for rs3918290 and 29 for rs75017182.	Supported metadata	donor_flow.json, stage2_resolve_donors.py	Same-population fallback for 8 and 25; no RNA result.
+S203	Four archived Geuvadis BAM headers reported a GRCh37-compatible chromosome 1 length.	Supported header check	alignment_inventory.json and E-GEUV-1 BAM byte-range checks	GRCh38 counts unresolved; two carrier runs had no exact-name archive match.
+S204	The downstream HapB3 boundary has GT–AG on the negative strand with the target alternate allele and CT–AG in the reference.	Supported reference sequence check	alignment_inventory.json ref_motifs and reference_segment source	A sequence motif is not evidence of an RNA read.
+S205	The zero-skip Geuvadis carrier retains a heterozygous 30× phased call and the historical pattern of 0 skip reads and 5 reads at each canonical junction.	Supported genotype and baseline index	alignment_inventory.json zero_case	No verified per-donor DP, AD, GQ, expression, fingerprint or allelic imbalance.
+S206	MAGE replicated either expected splice event.	UNVERIFIED	verification_checkpoint.md	Do not use as a manuscript claim.
+S207	The four original carrier alignments reproduced the Geuvadis index.	UNVERIFIED	verification_checkpoint.md	GRCh38 BAM verification was not performed.

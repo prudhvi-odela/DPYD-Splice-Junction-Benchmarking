@@ -1,0 +1,52 @@
+{
+  "transcript": "ENST00000370192.8",
+  "cohorts": {
+    "mage_donors": 731,
+    "geuvadis_donors": 464,
+    "mage_only_donors": 638,
+    "geuvadis_phase3_carriers": 4,
+    "geuvadis_carriers_confirmed_30x": 4,
+    "geuvadis_carrier_runs": 6
+  },
+  "events": {
+    "rs3918290": {
+      "prior_phase3_candidates": 2,
+      "confirmed_prior": 2,
+      "prior_not_confirmed": 0,
+      "newly_eligible": 0,
+      "selected": {
+        "carrier": 2,
+        "noncarrier": 10
+      },
+      "carrier_zygosity": {
+        "alt_1": 2
+      },
+      "control_matches": {
+        "same_batch": 2,
+        "population_fallback": 8
+      },
+      "genotype_missing_or_other": 0,
+      "replicate_release_disagreements": 0
+    },
+    "rs75017182": {
+      "prior_phase3_candidates": 6,
+      "confirmed_prior": 6,
+      "prior_not_confirmed": 0,
+      "newly_eligible": 0,
+      "selected": {
+        "carrier": 6,
+        "noncarrier": 29
+      },
+      "carrier_zygosity": {
+        "alt_1": 6
+      },
+      "control_matches": {
+        "population_fallback": 25,
+        "same_batch": 4
+      },
+      "genotype_missing_or_other": 0,
+      "replicate_release_disagreements": 0
+    }
+  },
+  "controls_shared_between_events": 0
+}

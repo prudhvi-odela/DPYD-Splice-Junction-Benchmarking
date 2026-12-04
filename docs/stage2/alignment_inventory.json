@@ -1,0 +1,71 @@
+{
+  "archive_inventory": {
+    "bam_and_index_listed": 4,
+    "archived_donors": 4,
+    "all_runs": 6,
+    "header_chr1_lengths": {
+      "249250621": 4
+    }
+  },
+  "ref_motifs": {
+    "rs3918290": {
+      "S": {
+        "negative_strand_reference": "GTAG"
+      },
+      "I": {
+        "negative_strand_reference": "GTAG"
+      },
+      "O": {
+        "negative_strand_reference": "GTAG"
+      }
+    },
+    "rs75017182": {
+      "P1": {
+        "negative_strand_reference": "GTAG",
+        "negative_strand_with_target_alt": "GTAG"
+      },
+      "P2": {
+        "negative_strand_reference": "CTAG",
+        "negative_strand_with_target_alt": "GTAG"
+      },
+      "K": {
+        "negative_strand_reference": "GTAG",
+        "negative_strand_with_target_alt": "GTAG"
+      }
+    }
+  },
+  "fastq_bytes_by_group": {
+    "MAGE/rs3918290/carrier": 6620258926,
+    "MAGE/rs3918290/noncarrier": 29708897110,
+    "MAGE/rs75017182/carrier": 18284249239,
+    "MAGE/rs75017182/noncarrier": 90254953361,
+    "Geuvadis/rs3918290/carrier": 19221830837
+  },
+  "unique_run_count": 53,
+  "unique_fastq_bytes": 164090189473,
+  "zero_case": {
+    "historical_index_counts": {
+      "skip": 0,
+      "left": 5,
+      "right": 5
+    },
+    "phased_30x_call": "alt_1",
+    "unphased_dna_qc": "UNVERIFIED",
+    "RNA_fingerprint": "UNVERIFIED",
+    "DPYD_expression": "UNVERIFIED",
+    "RNA_allelic_imbalance": "UNVERIFIED"
+  },
+  "input_sha256": {
+    "vcf2020.vcf": "37baf93fd8f8db9ecfc1f37233fe5df9a318133e9538dea96e9a76f665b1066a",
+    "vcf2022.vcf": "c8bec5cc278b7415f9bd7e703cbe74fb0ddef96b61cc1a5cf3005c9183aeec51",
+    "geuvadis.raw": "53a263a2532594b672d307de7b55cb24ca3b03304011bdc3070431d9cb352de2",
+    "mage.raw": "8545baac0f06f342c0a67e1df6f458bc15816bc65c90908f650aa1913322081a",
+    "transcript.raw": "d418cc2c45dd39ad652d7debf9516af15ec8919745e7b11bc4efc2f4171500bb",
+    "reference_segment.json": "c291a5bb8a979f37ecac5c26b6aa1c01755baeaf7067959d11bef2f240237059",
+    "geu_manifest.raw": "1cad83af809cd4d515bdf7fedd322bd70f19dd431579101dffbf1ddc32a25c30",
+    "expanded-index.raw": "7d47e37e277c0bd80590bc30c88ffac85589b94ec5491b3f6fe7c14c41424e0c",
+    "expanded-skip.raw": "639ca414651528e790a4c0fbd0fca2a3b089faf7d91da2390ec0a9c88c6df206",
+    "expanded-left.raw": "9f2b54ba8c67fcf31bca22ed7f33b087677145fbfa2b7992b042abbc903b6362",
+    "expanded-right.raw": "27c0fac148fba4174471b5afed03111bef6e4b2c608b5839d4af80b10671dd66"
+  }
+}
