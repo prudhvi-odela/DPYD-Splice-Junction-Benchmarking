@@ -1,0 +1,13 @@
+id	proposed_sentence_or_claim	status	evidence	limit
+B01	The rs3918290 splice-donor allele had prior molecular evidence of the expected exon deletion.	Supported	Vreken 1997 PubMed 9470816 abstract	Prior mechanism, no new biology claim.
+B02	The baseline Geuvadis cohort had 4 C/T and 443 C/C donors, with 645 linked RNA runs.	Supported baseline	results/geuvadis_coverage_summary.tsv expanded ALL rows and results/geuvadis_flow_and_sources.json at 1825ec7	Previously observed data.
+B03	The exact skip was observed in 3 of 4 carriers and 0 of 443 noncarriers in the index.	Supported baseline	results/geuvadis_junction_plot_data.tsv at 1825ec7	Raw detection. Covered-zero denominator is smaller.
+B04	At the symmetric five-read threshold, the detection comparison was 2 of 3 versus 0 of 288.	Supported baseline	results/geuvadis_coverage_summary.tsv scope expanded, population ALL, rule symmetric, canonical_min 5 at 1825ec7	One carrier with skip evidence fell below the rule.
+B05	A symmetric canonical read filter can exclude observed positives with low canonical support.	Supported example	docs/geuvadis_expanded_results.md and results/geuvadis_junction_plot_data.tsv at 1825ec7	One detected carrier had seven skip reads and a minimum canonical count of four. No causal bias magnitude estimated.
+L01	Genotype-linked splice analysis has precedent in Geuvadis.	Supported	Rivas 2015, doi:10.1126/science.1261877; Monlong 2014, doi:10.1038/ncomms5698	Variant/junction-level priority unverified.
+L02	Shiraishi and colleagues listed chr1:97450058 C>T in an intron-retention-associated variant screen.	Supported	Shiraishi 2022 Supplementary Data 3 and 4, exact CHROM/POS/REF/ALT row	Detected_Count=15 belongs to their endpoint.
+L03	The targeted GTEx Portal v8 and v11 sQTL queries returned zero displayed rows.	Supported restricted lookup	search_log.tsv gtv8/gtv11; supplement audit	Does not establish absence or whether this exact pair was tested.
+L04	The exact Geuvadis comparison has never been published.	UNVERIFIED	literature_review.md unresolved supplementary and search scope	Exclude as a manuscript claim.
+M01	MAGE offers donor-disjoint carrier candidates for follow-up.	Supported baseline metadata	docs/mage_replication_feasibility.md at 1825ec7	High-coverage calls and target RNA evidence remain unverified.
+M02	MAGE independently replicated either target.	UNVERIFIED	Stage 2 pending	Exclude as a manuscript claim.
+G01	GI-DB browser counts were 49/19536 and 312/19536 for rs3918290 and rs75017182, respectively.	Supported baseline	results/dpyd_browser_controls.csv at 1825ec7	Supplementary population-frequency context.

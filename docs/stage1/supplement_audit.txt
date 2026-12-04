@@ -1,0 +1,20 @@
+pubmed-allele 86 2b4b58c8a9fade8f3a621c3136c5488ffdf294018da4ae42cdf67b616dfb82f1
+pubmed-cohort 0 78da41317b91b3ae54af0899a975d353e511a904bafcab1885db96689e1bc99c
+pubmed-junction 0 791006f7cf5a6edc5c8674c6c53c152939c79489ea072d856352208df8ae17a3
+pubmed-methods 93 359ee8204f4daa0db8a34a78e423d541351480950026dba4b57df37c0a2e3e80
+epmc-allele 657 6c87de71a19bebe8a9342ec348e4d75069fe1ad6f7d5d694c5acbbc6daf55674
+epmc-cohort 54 97b77a9863637d120e9d587c7469e847f8b2d892c7c4937a9408b515219b56ef
+epmc-junction 7 d0c209351382177f904b04a0b45c604aebe9059db1325cdc6126da850cbd3e38
+epmc-methods 1198 41c3ac7e7fd7d9554d0c46e9aabdd7cba46096abb22d258600cc121cbdbbf7df
+epmc-targeted 0 d22f41669a14e29cecd8af82c56391948ce536d370c7f29c3791f763490323f8
+epmc-variant-pair 4 e3ad3a6fc806f9a73e7a8d83fa723741fbba2c231490339b719eb1fcf4785a30
+epmc-biorxiv 2 2d38324856b13fdf9cff3c989ec0c3f00fca758bcb63f62e28f2653c43847796
+gtv8 0 3690916b0493a2e8b5d3c37b97131d6e8759883d02f1f340b2cc6209b9de3631
+gtv11 0 3690916b0493a2e8b5d3c37b97131d6e8759883d02f1f340b2cc6209b9de3631
+eur header SNP_ID	ID	GENE_ID	PROBE_ID	CHR_SNP	CHR_GENE	SNPpos	TSSpos	distance	rvalue	pvalue	log10pvalue rows 116079 marker_matches 0 376541459d68489df8a8048bd68f2b81df487438509f552394a21e943145d5bf
+yri header SNP_ID	ID	GENE_ID	PROBE_ID	CHR_SNP	CHR_GENE	SNPpos	TSSpos	distance	rvalue	pvalue	log10pvalue rows 4149 marker_matches 0 9a8c2acc92bf3b458309ca96cbc0802c41891d573d1445f6e30f9264896db613
+ir5 source SHA256 44b562d9808f7cd51fd92afbd07c6fb0b3f9d0a18c091e6f8ff92fbfb6e0a363
+ir6 exact allele {"CHROM": "chr1", "POS": "97450058", "REF": "C", "ALT": "T", "GENE": "DPYD", "MOTIF_POS": "chr1:97450053-97450061", "MOTIF_STRAND": "-", "MOTIF_TYPE": "Donor", "Is_Canonical": "TRUE", "AF_gnomAD": "0.0047", "Pathogenecity_Rank": "Tier4", "Cancer_Gene_Census": "FALSE", "Cancer_Predisposition_Gene": "FALSE", "ACMG_v3": "FALSE", "Happlo_Insufficienty": "Gene associated with autosomal recessive phenotype", "Detected_Count": "15"}
+ir6 source SHA256 ecee4a3b1c8c16302ed859d401d1ec66ec6a9b2e6751498bd99f7e3dfe728aec
+ir7 exact allele {"CHROM": "chr1", "POS": "97450058", "REF": "C", "ALT": "T", "GENE": "DPYD", "MOTIF_POS": "chr1:97450053-97450061", "MOTIF_STRAND": "-", "MOTIF_TYPE": "Donor", "Is_Canonical": "TRUE", "AF_gnomAD": "0.0047", "Rank": "Tier1", "Detected_Count": "15"}
+ir7 source SHA256 0bc36141b0466a53f9d7a2efd3d211c7f0cc468afbb350208b9e2712affe3b2f
