@@ -1,0 +1,7 @@
+analysis	group	detected	denominator	observed_zero	low_coverage	unresolved_linkage	proportion	exact95_low	exact95_high
+all_eligible	carrier	3	4	1	0	0	0.75	0.19412044968324338	0.9936905367902901
+all_eligible	noncarrier	0	443	443	0	0	0.0	0.0	0.008292467878208287
+five_reads_zero_interpretation	carrier	3	4	1	0	0	0.75	0.19412044968324338	0.9936905367902901
+five_reads_zero_interpretation	noncarrier	0	288	288	155	0	0.0	0.0	0.012726928093101822
+five_reads_symmetric	carrier	2	3	1	1	0	0.6666666666666666	0.09429932405071303	0.9915962413403874
+five_reads_symmetric	noncarrier	0	288	288	155	0	0.0	0.0	0.012726928093101822

@@ -1,0 +1,13 @@
+rule	canonical_min	group	total_eligible	skip_detected	covered_zero	insufficient_coverage	unresolved_linkage
+zero_interpretation	3	carrier	4	3	1	0	0
+zero_interpretation	3	noncarrier	443	0	368	75	0
+zero_interpretation	5	carrier	4	3	1	0	0
+zero_interpretation	5	noncarrier	443	0	288	155	0
+zero_interpretation	10	carrier	4	3	0	1	0
+zero_interpretation	10	noncarrier	443	0	150	293	0
+symmetric	3	carrier	4	3	1	0	0
+symmetric	3	noncarrier	443	0	368	75	0
+symmetric	5	carrier	4	2	1	1	0
+symmetric	5	noncarrier	443	0	288	155	0
+symmetric	10	carrier	4	0	0	4	0
+symmetric	10	noncarrier	443	0	150	293	0

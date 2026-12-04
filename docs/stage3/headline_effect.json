@@ -1,0 +1,17 @@
+{
+  "analysis": "five_reads_zero_interpretation",
+  "carrier": [
+    3,
+    1
+  ],
+  "noncarrier": [
+    0,
+    288
+  ],
+  "risk_difference": 0.75,
+  "newcombe95": [
+    0.3004490977995683,
+    0.9544127391902995
+  ],
+  "fisher_two_sided_descriptive_p": 9.739516627789763e-07
+}

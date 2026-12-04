@@ -174,6 +174,7 @@ def run(payloads, out):
     for row in summary:
         if row["population"] == "ALL":
             print(row)
+    return cohort
 
 
 if __name__ == "__main__":

@@ -1,0 +1,10 @@
+{
+  "title": "Coverage-aware recovery of the DPYD rs3918290 splice junction: Geuvadis Stage 3 analysis",
+  "upload_type": "software",
+  "description": "Versioned code, aggregate results, and verification notes for historical Geuvadis rs3918290 exact-junction detection. Includes the locked coverage rules, exact intervals, and reproducibility information. The separate archived-alignment check and pending MAGE RNA replication do not enter these statistics.",
+  "creators": [{"name": "prudhvi-odela"}],
+  "version": "stage3-geuvadis-v1",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["computational biology", "DPYD", "RNA splicing", "Geuvadis", "reproducibility"]
+}
