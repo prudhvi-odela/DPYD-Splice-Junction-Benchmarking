@@ -1,0 +1,26 @@
+# Stage 4 reviewer assessment
+
+## Ten likely rejection reasons
+
+| # | Reviewer concern | Response and residual limitation |
+| --- | --- | --- |
+| 1 | The allele–junction relationship is established, and the closest study may have analyzed this exact comparison. | The draft treats the allele as a positive control and assigns no priority. Exact Rivas overlap is UNVERIFIED. If confirmed, compare the reports directly and assess whether the coverage and source-disagreement observations add enough value. |
+| 2 | Four carriers are too few for a stable detection estimate. | Report the actual counts and exact interval. Detection in 3 of 4 carriers gives an interval of 19.41% to 99.37%. Precision remains limited. |
+| 3 | The legacy audit might be mistaken for replication. | Separate source-level audit results from donor-level results. The legacy files are from the same libraries. Independent MAGE RNA replication remains pending. |
+| 4 | The coverage rule selects against the event being measured. | Preserve all eligible donors in the primary comparison. Show the zeros-only and symmetric rules separately. The symmetric five-read filter excluded a confirmed carrier with seven skip reads. |
+| 5 | A striking p-value could be mistaken for validation. | Label the locked Fisher test descriptive, specify its subset and give event counts and intervals. The event was expected and the cohort was previously examined. |
+| 6 | The two fragments could reflect alignment ambiguity. | Give the exact CIGAR gap and reference-matching anchors. State MAPQ 255, absent NH and unresolved NM disagreement. Unique mapping remains UNVERIFIED. |
+| 7 | Missing runs and no legacy C/C controls limit the audit. | Display all carrier run availability and separate donor and run units. Two runs were unavailable and the legacy panel had no C/C controls. |
+| 8 | The source disagreement has several possible explanations. | Give the same-run count comparison and build provenance. The analysis cannot identify the source of the disagreement. Comparable pipeline-level provenance remains incomplete. |
+| 9 | Readers may be unable to rerun or lawfully access parts of the analysis. | Cite the locked local tag, run instructions, checksums and the primary accessions. Public release, persistent archive, reuse and human-data declarations require confirmation before submission. |
+| 10 | A draft with AI assistance and unfinished declarations cannot be assigned author accountability. | Document the assistance, then have the authors independently validate and rewrite the scientific narrative, regenerate or approve venue-eligible figures, and confirm contributions, funding, conflicts, affiliations and ethics. Those author confirmations remain pending. |
+
+## Venue decision
+
+**Hold submission.** The manuscript is ready for substantive author review. The remaining scientific decision is whether the coverage and archive findings support a single-cohort technical note after the closest prior-work comparison is settled, or whether the work needs independent RNA evidence.
+
+| Candidate | Fit | Decision |
+| --- | --- | --- |
+| BMC Research Notes | Research Notes accommodate focused extensions, replication and null findings. This is the closest fit for a narrowly framed single-cohort study. | **No-go now.** Obtain author sign-off, verify data reuse and declarations, and resolve or explicitly document the Rivas access limitation. If overlap is confirmed, reassess the remaining contribution. Springer Nature expects authors to lead and own the manuscript, check AI-assisted content and disclose substantive assistance. [Research Note guidance](https://link.springer.com/journal/13104/submission-guidelines/research-note) · [AI guidance](https://www.springernature.com/gp/policies/editorial-policies/ai-manuscript-preparation) |
+| F1000Research Brief Report | The format can accommodate a small or preliminary observation. Publication uses open peer review and has source-data and author eligibility requirements. | **No-go now.** Author eligibility and releasable underlying data remain UNVERIFIED. Policy permits certain coding and writing assistance with disclosure and rigorous review, and places specific restrictions on AI creation or manipulation of figures and data. Treat the current script-generated figure as a review artifact and have the authors independently regenerate it or verify eligibility with the platform before using it. [Brief Report guidance](https://f1000research.com/for-authors/article-guidelines/brief-report) · [Editorial and AI policies](https://f1000research.com/about/policies) |
+| G3: Genes, Genomes, Genetics | The genetics and genomics scope fits. The evidentiary contribution in this draft is a single known event in one cohort and an unresolved source disagreement. | **No-go on current evidence.** Reassess if independent RNA results or a broader validation substantiate the methodological point. Follow G3 and Oxford AI disclosure requirements, including the instructions for submission materials and manuscript sections. [G3 author guidance](https://academic.oup.com/G3JOURNAL/pages/author-guidelines) · [Oxford AI policy](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) |
