@@ -25,3 +25,8 @@ logs/
 /results/*.json
 /results/*.tsv
 !/results/rs3918290_donor_summary.tsv
+
+# Public aggregate outputs from the Geuvadis extension
+!/results/geuvadis_coverage_summary.tsv
+!/results/geuvadis_flow_and_sources.json
+!/results/geuvadis_junction_plot_data.tsv

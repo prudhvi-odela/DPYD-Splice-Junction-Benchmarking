@@ -4,7 +4,15 @@ Can splice-associated *DPYD* variant effects be evaluated using publicly availab
 
 *DPYD* encodes dihydropyrimidine dehydrogenase. Established splice-associated alleles provide controls for testing whether computational predictions and RNA evidence can be linked to the same event. This project benchmarks three published controls and performs a donor-level comparison for rs3918290.
 
-## Key result
+## Expanded Geuvadis result
+
+The expanded comparison included **4 rs3918290 heterozygotes and 443 C/C noncarriers**, with all 645 eligible RNA-seq runs linked to recount3. Using the same threshold of five reads at each canonical junction for both groups, the exact exon 13 to 15 skip was detected in **2 of 3 qualifying heterozygotes** and **0 of 288 qualifying noncarriers**. A fourth heterozygote had seven skip reads and fell below that threshold because the less-covered canonical junction had four reads. At ten reads, no heterozygote qualified.
+
+[Methods and results](docs/geuvadis_expanded_results.md) · [Aggregate table](results/geuvadis_coverage_summary.tsv) · [Figure](results/geuvadis_junction_coverage.png)
+
+The extension uses the same Geuvadis carrier donors as the pilot. The [MAGE eligibility check](docs/mage_replication_feasibility.md) identifies additional carrier candidates for future RNA-level validation. [GenomeIndia results](results/README.md) provide aggregate allele-frequency context.
+
+## Original pilot result
 
 The exact exon 13 → 15 junction was detected in **3 of 4 rs3918290 heterozygotes** in Geuvadis lymphoblastoid RNA-seq. The five positive runs represented three people. At the primary threshold of **at least five reads at each canonical junction per donor**, no skip reads were detected in **18 adequately covered noncarriers**. Seven additional noncarriers had insufficient coverage. All **40 runs from 29 donors** linked. The fourth carrier had zero skip reads and five reads at each canonical junction. It passed the primary threshold and had insufficient coverage at the stricter threshold of ten. [Aggregate results](results/rs3918290_donor_summary.tsv) · [Interpretation](docs/results_and_interpretation.md)
 
@@ -15,7 +23,7 @@ The exact exon 13 → 15 junction was detected in **3 of 4 rs3918290 heterozygot
 3. Link Geuvadis RNA runs through ENA, 1000 Genomes Phase 3 genotypes and recount3 identifiers. Compare all four heterozygous donors with five prespecified noncarriers from each of five Geuvadis populations.
 4. Sum repeated RNA runs within each person and classify outcomes using exact skip reads and canonical-junction coverage. Insufficient coverage leaves zero skip reads uninterpretable.
 
-The scripts use **Python 3.13.3 and its standard library**. SpliceAI and Pangolin were accessed through Broad's hosted service. RNA evidence uses existing junction indexes. [Methods](docs/methods.md) · [Workflow](docs/computational_workflow.md) · [Data sources](metadata/sources.md)
+The original analysis scripts use **Python 3.13.3 and its standard library**. The expanded analysis uses Python 3.10+ and the figure requires Matplotlib 3.6+. SpliceAI and Pangolin were accessed through Broad's hosted service. RNA evidence uses existing junction indexes. [Methods](docs/methods.md) · [Workflow](docs/computational_workflow.md) · [Data sources](metadata/sources.md)
 
 ## Interpretation and limitations
 

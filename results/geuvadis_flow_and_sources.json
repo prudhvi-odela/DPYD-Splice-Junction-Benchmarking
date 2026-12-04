@@ -1,0 +1,43 @@
+{
+  "flow": {
+    "ENA_donors": 464,
+    "ENA_runs": 667,
+    "analysis_donors": 447,
+    "analysis_runs": 645,
+    "fully_linked_donors": 447,
+    "linked_runs": 645,
+    "excluded": {
+      "missing_or_ineligible_population": 17
+    }
+  },
+  "sources": {
+    "expanded-skip.raw": {
+      "url": "https://snaptron.cs.jhu.edu/srav3h/snaptron?regions=chr1%3A97382462-97515725&exact=1",
+      "sha256": "639ca414651528e790a4c0fbd0fca2a3b089faf7d91da2390ec0a9c88c6df206"
+    },
+    "expanded-left.raw": {
+      "url": "https://snaptron.cs.jhu.edu/srav3h/snaptron?regions=chr1%3A97450224-97515725&exact=1",
+      "sha256": "9f2b54ba8c67fcf31bca22ed7f33b087677145fbfa2b7992b042abbc903b6362"
+    },
+    "expanded-right.raw": {
+      "url": "https://snaptron.cs.jhu.edu/srav3h/snaptron?regions=chr1%3A97382462-97450058&exact=1",
+      "sha256": "27c0fac148fba4174471b5afed03111bef6e4b2c608b5839d4af80b10671dd66"
+    },
+    "expanded-index.raw": {
+      "url": "https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/sra/metadata/42/ERP001942/sra.recount_project.ERP001942.MD.gz",
+      "sha256": "7d47e37e277c0bd80590bc30c88ffac85589b94ec5491b3f6fe7c14c41424e0c"
+    },
+    "expanded-panel.raw": {
+      "url": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel",
+      "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858"
+    },
+    "geu.raw": {
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB3366&result=read_run&fields=run_accession,sample_alias,sample_title,library_name&format=tsv",
+      "sha256": "b69f4dd8af75e96c947d461adad0013913f30efa246bc73a30a7a8eb02917002"
+    },
+    "rs3918290-ensembl.json": {
+      "url": "https://rest.ensembl.org/variation/human/rs3918290?genotypes=1;content-type=application/json",
+      "sha256": "473e22ce1428f972ccac295a1b0da228b187fab912b636cebea164d577aa6759"
+    }
+  }
+}
