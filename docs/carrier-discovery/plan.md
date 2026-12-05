@@ -5,3 +5,5 @@ Locked 2026-12-05T06:52:46.2913867+00:00 before the new metadata join. Screen pu
 Added 2026-12-05T06:53:13.8438404+00:00 before querying or joining new sample manifests: also screen the official HPRC Release 2 Kinnex RNA manifest under the same rules. A FLNC BAM listing alone does not establish an indexed reference alignment.
 
 Added 2026-12-05T06:54:17.8135471+00:00 before querying ENA for individual candidates: screen RNA-Seq read-run metadata for the concordant rs3918290 carrier IDs outside both baseline cohorts, using exact sample aliases and exact sample titles. Resolve any matches by primary study metadata, keep direct donor matches only, and report capped or undocumented searches as unresolved. This is a carrier-first complement to the cohort-first screen.
+
+Added 2026-12-05T06:55:47.2325522+00:00 before the cohort-wide join: screen full ENA run metadata for carrier-first studies PRJNA357867 and PRJNA1108327 with the same exact alias/title rule, and verify public analysis listings. A donor with conflicting exact aliases is unresolved.
