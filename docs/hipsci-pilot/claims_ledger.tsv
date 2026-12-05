@@ -1,0 +1,6 @@
+claim_id	claim	evidence	limit
+H01	The bounded query recovered both exact target sites.	query_log.jsonl and pilot_report.md	One cell line only
+H02	rs3918290 yielded one reference homozygote meeting the locked imputation criteria.	pilot_report.md	Imputed release call, orthogonal DNA confirmation pending
+H03	rs75017182 yielded one unresolved call because site imputation INFO was zero.	pilot_report.md	Reference-coded GT and GP do not overcome the prespecified INFO cutoff
+H04	137 distinct recorded HipSci donors have exact alias-linked VCF and RNA BAM/index listings.	pilot_report.md	Metadata linkage, no target genotype or cross-cohort identity verification for the unqueried donors
+H05	No carrier qualified for an RNA pilot.	aggregate_eligibility.tsv	No RNA data were accessed
