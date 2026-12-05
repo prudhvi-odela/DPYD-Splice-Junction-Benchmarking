@@ -1,0 +1,17 @@
+allele	rna_resource	unique_linked_metadata_ids	concordant_dna_calls	carriers	reference_homozygotes	unresolved_dna	carriers_in_geuvadis	carriers_mage_only	carriers_outside_both
+rs3918290	Real ONT	60	56	0	56	4	0	0	0
+rs3918290	HPRC Kinnex	206	202	0	202	4	0	0	0
+rs3918290	AFGR ENCODE	294	294	0	294	0	0	0	0
+rs3918290	AFGR published RNA subset	430	430	0	430	0	0	0	0
+rs3918290	PODER	22	19	0	19	3	0	0	0
+rs3918290	PRJNA357867	165	161	1	160	4	0	0	1
+rs3918290	PRJNA1108327	659	659	1	658	0	0	0	1
+rs3918290	Union	1053	1038	2	1036	15	0	0	2
+rs75017182	Real ONT	60	56	6	50	4	6	0	0
+rs75017182	HPRC Kinnex	206	202	2	200	4	1	1	0
+rs75017182	AFGR ENCODE	294	294	0	294	0	0	0	0
+rs75017182	AFGR published RNA subset	430	430	0	430	0	0	0	0
+rs75017182	PODER	22	19	0	19	3	0	0	0
+rs75017182	PRJNA357867	165	161	0	161	4	0	0	0
+rs75017182	PRJNA1108327	659	659	1	658	0	0	0	1
+rs75017182	Union	1053	1038	9	1029	15	7	1	1

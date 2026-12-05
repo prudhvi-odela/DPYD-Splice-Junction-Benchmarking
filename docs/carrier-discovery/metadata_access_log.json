@@ -1,0 +1,160 @@
+[
+  {
+    "key": "ont",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB76585&result=read_run&fields=run_accession,sample_title&format=tsv",
+    "status": 200,
+    "bytes": 1227,
+    "sha256": "b8cccd744c41c8bfa1e37abed45faf131f18918e7002a9866929638ca6dbb60d"
+  },
+  {
+    "key": "ont_files",
+    "url": "https://zenodo.org/api/records/18763244",
+    "status": 200,
+    "bytes": 29191,
+    "sha256": "5d07702cc6d8edf3a66611b31c52244359560fc50a5e68f9eb8109a1f64e99f5"
+  },
+  {
+    "key": "poder",
+    "url": "https://zenodo.org/records/14216603/files/00_sample_metadata.tsv?download=1",
+    "status": 404,
+    "error": "HTTP Error 404: NOT FOUND"
+  },
+  {
+    "key": "afgr",
+    "url": "https://api.github.com/repos/smontgomlab/AFGR/git/trees/main?recursive=1",
+    "status": 200,
+    "bytes": 1285,
+    "sha256": "f75f079c11f2f8f5d9fc3bdea6078d4378283c480e5f1f7e7fae739c07b834a3"
+  },
+  {
+    "key": "hprc",
+    "url": "https://raw.githubusercontent.com/human-pangenomics/hprc_intermediate_assembly/main/data_tables/sequencing_data/data_kinnex_release2_v1.0.index.csv",
+    "status": 200,
+    "bytes": 165652,
+    "sha256": "ad4b5755db97fe4436cca44c2ef159e3be0f7811be2d394a369fecf104b50af5"
+  },
+  {
+    "key": "poder_api",
+    "url": "https://zenodo.org/api/records/14216603/files/00_sample_metadata.tsv/content",
+    "status": 404,
+    "error": "HTTP Error 404: NOT FOUND"
+  },
+  {
+    "key": "afgr_archive",
+    "url": "https://zenodo.org/api/records/20938527",
+    "status": 200,
+    "bytes": 19298,
+    "sha256": "04622c534d6ec73f61d79c8ce6460e4fc307952314e0a9b38aaa931b663d02be"
+  },
+  {
+    "key": "afgr_manifest",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/10659267/bin/media-2.zip",
+    "status": 200,
+    "bytes": 21530,
+    "sha256": "ca8b4f5f011cd6493be83dfa11962bf6ad0e06cbce621b6c0d8e285a28efdb8e"
+  },
+  {
+    "key": "afgr_encode",
+    "url": "https://www.encodeproject.org/search/?type=Experiment&searchTerm=AFGR&assay_title=total+RNA-seq&field=accession&field=biosample_ontology&field=replicates.library.biosample.donor&field=replicates.library.biosample.accession&limit=all&format=json",
+    "status": 200,
+    "bytes": 1040658,
+    "sha256": "fd5cc3c6b6cde043fd21b21f93ee6e906de312586795e0deb5f30363dfb82696"
+  },
+  {
+    "key": "poder_version",
+    "url": "https://zenodo.org/api/records/16759000/files/00_sample_metadata.tsv/content",
+    "status": 200,
+    "bytes": 17759,
+    "sha256": "bef2a282f75fc3986ae7bc753de7201d7b93487b51fec6ea79a3c6c543d31523"
+  },
+  {
+    "key": "afgr_430",
+    "url": "https://zenodo.org/api/records/20938527/files/430_AFGR_sample_list.txt.gz/content",
+    "status": 200,
+    "bytes": 904,
+    "sha256": "54a7578015b40b06defa887585f08b8b22ffdce7007562bae533209a9473096d"
+  },
+  {
+    "key": "geo_exact",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2431281&targ=self&form=text&view=full",
+    "status": 200,
+    "bytes": 2905,
+    "sha256": "b7cb6d153ea583067a27e4d9146b84a8113732438736c14542aee90c7bbdeb2d"
+  },
+  {
+    "key": "PRJNA357867",
+    "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA357867",
+    "status": 200,
+    "bytes": 3325,
+    "sha256": "9b9a455ff10ec999c5b4b08e0f2162dc750c6eff475d2d7c79504f0b6dcf52d7"
+  },
+  {
+    "key": "PRJNA1108327",
+    "url": "https://www.ebi.ac.uk/ena/browser/api/xml/PRJNA1108327",
+    "status": 200,
+    "bytes": 2330,
+    "sha256": "c5d3a250dd866e253912addab6b7a775f24270d7d3cb8ac80900ce678649f6ed"
+  },
+  {
+    "key": "SRR5117652",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRR5117652&result=read_run&fields=run_accession,experiment_accession,sample_accession,library_name,library_selection,library_source,library_layout,read_count,fastq_bytes,submitted_ftp&format=tsv",
+    "status": 200,
+    "bytes": 234,
+    "sha256": "bfc961e184032177b31a7b89e3f7fb9afd71f51acd74939ff60396c1792fda5c"
+  },
+  {
+    "key": "SRR5117653",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRR5117653&result=read_run&fields=run_accession,experiment_accession,sample_accession,library_name,library_selection,library_source,library_layout,read_count,fastq_bytes,submitted_ftp&format=tsv",
+    "status": 200,
+    "bytes": 234,
+    "sha256": "d90d21656a6f5538878ce2241a9d34a84d1ec7fca199c220313b3c8e91bf6b3f"
+  },
+  {
+    "key": "SRR28915945",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRR28915945&result=read_run&fields=run_accession,experiment_accession,sample_accession,library_name,library_selection,library_source,library_layout,read_count,fastq_bytes,submitted_ftp&format=tsv",
+    "status": 200,
+    "bytes": 260,
+    "sha256": "7575381bb88d1d340c83a704a7c384c0bbda91f4915fb18646f1179d6392b194"
+  },
+  {
+    "key": "PRJNA357867_runs",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA357867&result=read_run&fields=run_accession,sample_alias,sample_title,library_strategy,submitted_ftp,fastq_bytes&limit=1000&format=tsv",
+    "status": 200,
+    "bytes": 16828,
+    "sha256": "04c379b41201a2415de56731e440cb205027c11ddc6c7c376f070cc65ee3b8ac"
+  },
+  {
+    "key": "PRJNA357867_analysis",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA357867&result=analysis&fields=analysis_accession,analysis_type,submitted_ftp&limit=1000&format=tsv",
+    "status": 200,
+    "bytes": 47,
+    "sha256": "9ae41b91e00779bc7beffe0c98d5ccf4d0358fa44e567a7b442e37d7a4c29df6"
+  },
+  {
+    "key": "PRJNA1108327_runs",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1108327&result=read_run&fields=run_accession,sample_alias,sample_title,library_strategy,submitted_ftp,fastq_bytes&limit=1000&format=tsv",
+    "status": 200,
+    "bytes": 54077,
+    "sha256": "9d613da1702eb7bffbfbbe3320c5beb39d0c58bad855a306cd8633c2fd99a20b"
+  },
+  {
+    "key": "PRJNA1108327_analysis",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1108327&result=analysis&fields=analysis_accession,analysis_type,submitted_ftp&limit=1000&format=tsv",
+    "status": 200,
+    "bytes": 47,
+    "sha256": "9ae41b91e00779bc7beffe0c98d5ccf4d0358fa44e567a7b442e37d7a4c29df6"
+  },
+  {
+    "key": "SRP095272_recountmeta",
+    "url": "https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/sra/metadata/72/SRP095272/sra.recount_project.SRP095272.MD.gz",
+    "status": 200,
+    "bytes": 2435,
+    "sha256": "1b0b2fbfb0fd04c885a33ff09599a32d77fa8bdf2f8138793c0fc97491ea5520"
+  },
+  {
+    "key": "SRP505966_recountmeta",
+    "url": "https://recount-opendata.s3.amazonaws.com/recount3/release/human/data_sources/sra/metadata/66/SRP505966/sra.recount_project.SRP505966.MD.gz",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found"
+  }
+]
