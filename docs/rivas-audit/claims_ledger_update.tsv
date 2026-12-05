@@ -1,0 +1,5 @@
+id	claim	status	source	limit
+R01	Rivas et al. analyzed genotype-linked splice effects in Geuvadis LCLs.	VERIFIED	Science 348:666–669, Figs. 1 and 3	462 is a study-wide donor count.
+R02	The accessible main-article copies showed no target text match for rs3918290, DPYD or the verified exact skip coordinates.	VERIFIED SEARCH RESULT	audit_report.md and text_search.tsv	Applies to searched encodings only.
+R03	Rivas reported the exact allele-linked Geuvadis carrier-versus-noncarrier detection comparison.	UNVERIFIED	comparison.tsv and access_log.tsv	Supplement PDF and Data File S1 inaccessible.
+R04	The short report can describe its coverage sensitivity and same-run source discrepancy.	SUPPORTED PROJECT OBSERVATIONS	docs/stage3/statistical_review.md and docs/stage2/grch37/verification_report.md	Priority and cause of discrepancy remain unresolved.
