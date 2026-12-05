@@ -1,0 +1,15 @@
+group	rule	threshold	frozen_donors	detected	zero_in_comparison	low_canonical_excluded
+carrier	all	0	1	0	1	0
+carrier	zeros_only	3	1	0	0	1
+carrier	zeros_only	5	1	0	0	1
+carrier	zeros_only	10	1	0	0	1
+carrier	symmetric	3	1	0	0	1
+carrier	symmetric	5	1	0	0	1
+carrier	symmetric	10	1	0	0	1
+controls	all	0	5	0	5	0
+controls	zeros_only	3	5	0	0	5
+controls	zeros_only	5	5	0	0	5
+controls	zeros_only	10	5	0	0	5
+controls	symmetric	3	5	0	0	5
+controls	symmetric	5	5	0	0	5
+controls	symmetric	10	5	0	0	5
